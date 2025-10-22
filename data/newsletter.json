@@ -1,0 +1,16 @@
+{
+  "subscribers": [
+    {
+      "email": "test+hero@example.com",
+      "createdAt": "2025-10-21T22:14:05.297Z",
+      "coupon": "COZY10-YWDV9A",
+      "source": "hero"
+    },
+    {
+      "email": "dhanna1981@gmail.com",
+      "createdAt": "2025-10-22T14:03:13.172Z",
+      "coupon": "COZY10-CQMHZD",
+      "source": "hero"
+    }
+  ]
+}

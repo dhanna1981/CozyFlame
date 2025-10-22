@@ -1,0 +1,33 @@
+/* Minimal CSS for prototype (Tailwind removed for simplicity) */
+html,body,#__next { height: 100%; }
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 0; color: #111 }
+.container { max-width: 1024px; margin: 0 auto; padding: 1.5rem }
+.text-center { text-align: center }
+.py-20 { padding-top: 5rem; padding-bottom: 5rem }
+.text-4xl { font-size: 2.25rem; }
+.md\:text-6xl { font-size: 3.75rem }
+.font-bold { font-weight: 700 }
+.mt-4 { margin-top: 1rem }
+.text-xl { font-size: 1.25rem }
+.text-gray-700 { color: #475569 }
+.mt-6 { margin-top: 1.5rem }
+.bg-orange-500 { background: #fb923c }
+.text-white { color: #fff }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem }
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem }
+.rounded-lg { border-radius: 0.75rem }
+.border { border: 1px solid #e5e7eb }
+.grid { display: grid }
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)) }
+@media (min-width: 768px) { .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) } .md\:text-6xl { font-size: 3.75rem } }
+
+/* Minimal snowfall effect for holiday pages */
+.snowflake { position: fixed; top: -10px; z-index: 50; pointer-events: none; animation: fall 8s linear infinite }
+@keyframes fall { 0% { transform: translateY(-10vh); opacity: 0 } 10% { opacity: 1 } 100% { transform: translateY(110vh); opacity: 0 } }
+
+/* Urgency animations */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.95; transform: scale(1.01); }
+}
+

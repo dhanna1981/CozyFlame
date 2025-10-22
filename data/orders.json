@@ -1,0 +1,52 @@
+[
+  {
+    "id": "c5d47727-5424-4ecd-a26e-ee10ad6f129b",
+    "email": "test@example.com",
+    "shippingAddress": {
+      "address": "123 Main St",
+      "city": "NYC",
+      "zip": "10001"
+    },
+    "items": [
+      {
+        "productId": "prod-diffuser",
+        "slug": "cozy-flame-diffuser",
+        "title": "CozyFlame Diffuser",
+        "priceCents": 4990,
+        "qty": 1
+      }
+    ],
+    "subtotalCents": 4990,
+    "discountCents": 499,
+    "totalCents": 4491,
+    "coupon": "HOLIDAY10",
+    "paymentMethod": "stripe",
+    "status": "PAID",
+    "createdAt": "2025-10-20T15:22:57.839Z"
+  },
+  {
+    "id": "747424da-c1ba-47d6-9a67-1254d190f8f8",
+    "email": "buyer@test.com",
+    "shippingAddress": {
+      "address": "123 Main St",
+      "city": "Austin",
+      "zip": "78701"
+    },
+    "items": [
+      {
+        "slug": "test",
+        "title": "Test Product",
+        "priceCents": 2499,
+        "qty": 1
+      }
+    ],
+    "subtotalCents": 2499,
+    "discountCents": 250,
+    "totalCents": 2249,
+    "coupon": "COZY10-YWDV9A",
+    "paymentMethod": "test",
+    "paymentIntentId": null,
+    "status": "PAID",
+    "createdAt": "2025-10-21T22:30:48.548Z"
+  }
+]

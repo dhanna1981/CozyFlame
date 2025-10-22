@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1760973883338,
+    "sessionId": null,
+    "role": "user",
+    "content": "Hi, what oils do you recommend?",
+    "createdAt": "2025-10-20T15:24:43.338Z"
+  },
+  {
+    "id": 1760973883341,
+    "sessionId": null,
+    "role": "assistant",
+    "content": "Hi — I'm Cozy. I can recommend our best oils like Lavender Calm, Holiday Blend, or build a 3-for-$24.95 bundle. Would you like me to create a checkout link?",
+    "createdAt": "2025-10-20T15:24:43.339Z"
+  }
+]

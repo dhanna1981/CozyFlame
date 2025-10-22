@@ -1,0 +1,119 @@
+{
+  "products": [
+    {
+      "id": "prod-diffuser-001",
+      "slug": "cozyflame-aroma-diffuser",
+      "title": "CozyFlame Aroma Diffuser",
+      "type": "DIFFUSER",
+      "priceCents": 3999,
+      "description": "Transform your space with our premium flame-effect diffuser. Realistic flickering flame, whisper-quiet operation, and soothing aromatherapy in one beautiful device. Perfect for bedrooms, living rooms, and offices.",
+      "scentNotes": null,
+      "volumeMl": null,
+      "stock": 500,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-bundle-starter",
+      "slug": "starter-bundle",
+      "title": "Starter Bundle - Diffuser + 2 Oils",
+      "type": "BUNDLE",
+      "priceCents": 5999,
+      "description": "Everything you need to create the perfect cozy atmosphere. Includes our signature CozyFlame Diffuser plus your choice of 2 premium essential oils. Save $10 vs buying separately!",
+      "scentNotes": "Choose 2 oils at checkout",
+      "volumeMl": null,
+      "stock": 500,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-bundle-premium",
+      "slug": "premium-bundle",
+      "title": "Premium Bundle - Diffuser + 5 Oils",
+      "type": "BUNDLE",
+      "priceCents": 8999,
+      "description": "The complete CozyFlame experience. Our best-selling diffuser with 5 handpicked essential oils for every mood: Lavender (calm), Sweet Orange (joy), Peppermint (focus), Eucalyptus (refresh), and Vanilla (comfort). Save $35!",
+      "scentNotes": "Lavender, Orange, Peppermint, Eucalyptus, Vanilla",
+      "volumeMl": 50,
+      "stock": 300,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-oil-lavender",
+      "slug": "lavender-essential-oil",
+      "title": "Lavender Essential Oil - Calm & Relaxation",
+      "type": "OIL",
+      "priceCents": 1499,
+      "description": "Pure lavender essential oil promotes relaxation and peaceful sleep. Perfect for bedtime routines and stress relief.",
+      "scentNotes": "Floral, calming, herbaceous",
+      "volumeMl": 10,
+      "stock": 1000,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-oil-orange",
+      "slug": "sweet-orange-essential-oil",
+      "title": "Sweet Orange Essential Oil - Joy & Energy",
+      "type": "OIL",
+      "priceCents": 1499,
+      "description": "Bright and uplifting sweet orange oil energizes your space and lifts your mood. Great for morning routines.",
+      "scentNotes": "Citrus, fresh, uplifting",
+      "volumeMl": 10,
+      "stock": 1000,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    },
+    {
+      "id": "prod-oil-peppermint",
+      "slug": "peppermint-essential-oil",
+      "title": "Peppermint Essential Oil - Focus & Clarity",
+      "type": "OIL",
+      "priceCents": 1499,
+      "description": "Invigorating peppermint oil enhances focus and mental clarity. Ideal for work and study sessions.",
+      "scentNotes": "Minty, crisp, refreshing",
+      "volumeMl": 10,
+      "stock": 1000,
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7fefe195dd6942839040f8a4bac79ff5m.jpg",
+      "isActive": true
+    }
+  ],
+  "coupons": [
+    {
+      "code": "HOLIDAY10",
+      "type": "PERCENT",
+      "value": 10,
+      "active": true
+    },
+    {
+      "code": "B2G1FREE",
+      "type": "B2G1",
+      "value": 0,
+      "active": true
+    }
+  ],
+  "oilBundleRule": {
+    "name": "Any 3 Oils for $24.95",
+    "minItems": 3,
+    "discountType": "FIXED",
+    "discountValueCents": 2495
+  },
+  "crossSellRules": [
+    {
+      "triggerProductId": "prod-diffuser",
+      "triggerType": "ADD_TO_CART",
+      "targetProductSlugs": [
+        "lavender-calm",
+        "sweet-orange-joy",
+        "peppermint-focus"
+      ],
+      "message": "Customers who bought this also love these oils.",
+      "priority": 10
+    }
+  ],
+  "admin": {
+    "email": "admin@cozyflame.test",
+    "password": "Password123!"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "email-1761085848552-iywe50tsk",
+    "to": "buyer@test.com",
+    "subject": "Order Confirmation #747424da",
+    "body": "Thank you for your order! Your order #747424da-c1ba-47d6-9a67-1254d190f8f8 has been confirmed. Total: $22.49. Track your order at /track/747424da-c1ba-47d6-9a67-1254d190f8f8",
+    "type": "order_confirmation",
+    "sentAt": "2025-10-21T22:30:48.552Z",
+    "orderId": "747424da-c1ba-47d6-9a67-1254d190f8f8"
+  }
+]
